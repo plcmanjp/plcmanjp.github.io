@@ -30,7 +30,6 @@
   --emerald-soft: rgba(23, 122, 82, 0.11);
   --plc: #efede5;
   --macro: #eeece6;
-  --feed: #eaf0e6;
   --soft: #f0efe9;
   --focus: #a23c18;
   --grid-line: rgba(24, 27, 25, 0.048);
@@ -63,7 +62,6 @@
   --emerald-soft: rgba(74, 222, 128, 0.13);
   --plc: #222622;
   --macro: #1f2224;
-  --feed: #1d2720;
   --soft: #171a18;
   --focus: #f29a74;
   --grid-line: rgba(243, 243, 238, 0.045);
@@ -546,7 +544,6 @@ main:focus { outline: none; }
 }
 .stage-tile:hover .stage-icons img:nth-child(1) { transform: translateY(-2px); }
 .stage-tile:hover .stage-icons img:nth-child(2) { transform: translateY(-4px); }
-.stage-tile:hover .stage-icons img:nth-child(3) { transform: translateY(-2px); }
 
 .stage-title {
   display: block;
