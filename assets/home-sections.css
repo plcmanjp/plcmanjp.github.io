@@ -36,6 +36,7 @@
 .product-identity {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   gap: 12px;
   padding: 6px 14px 6px 6px;
   margin-bottom: 22px;
@@ -44,15 +45,17 @@
   background: var(--surface-2);
   font-size: 12px;
   font-weight: 650;
+  line-height: 1.25;
   color: var(--ink-soft);
 }
 .product-identity img {
+  flex: none;
   width: 34px;
   height: 34px;
   object-fit: contain;
   border-radius: 9px;
 }
-.product-platform-sep { color: var(--muted); font-family: var(--font-mono); font-size: 11px; }
+.product-platform-sep { min-width: 0; color: var(--muted); font-weight: 600; }
 
 .feature-copy h3 {
   font-size: 16px;
@@ -101,19 +104,14 @@
 }
 .feature-copy .actions { margin-top: 28px; }
 
-/* Studio visual backdrop + device/window frames */
+/* Product images and window frames */
 .product-visual {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   min-width: 0;
-  padding: 28px 24px 20px;
-  border-radius: 20px;
-  border: 1px solid var(--line);
-  background: var(--plc);
 }
-.macro-visual { background: var(--macro); padding: 24px 22px 18px; }
 
 .window-chrome {
   width: 100%;
@@ -124,15 +122,15 @@
   overflow: hidden;
 }
 .window-bar {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(2.5rem, 1fr) minmax(0, max-content) minmax(2.5rem, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 10px 14px;
+  gap: 8px;
+  padding: 10px 12px;
   border-bottom: 1px solid var(--line);
   background: var(--surface-2);
 }
-.window-dots { display: inline-flex; gap: 6px; }
+.window-dots { display: inline-flex; justify-self: start; gap: 6px; }
 .window-dots span {
   width: 9px;
   height: 9px;
@@ -140,9 +138,12 @@
   background: var(--line-strong);
 }
 .window-title {
-  font-family: var(--font-mono);
-  font-size: 11px;
   color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  text-wrap: balance;
 }
 
 .visual-trigger {
@@ -215,6 +216,17 @@
   background: var(--surface);
 }
 .lightbox-caption { font-size: 13px; font-weight: 650; color: var(--ink); min-width: 0; }
+.lightbox-close,
+.card-badge,
+.filter-pill,
+.preview-badge,
+.plc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.25;
+  text-align: center;
+}
 .lightbox-close {
   flex-shrink: 0;
   min-width: 44px;
@@ -237,7 +249,6 @@
   align-items: center;
   justify-content: center;
   padding: 20px;
-  background: var(--paper);
   overflow: auto;
 }
 .lightbox-image {
@@ -281,14 +292,12 @@
   margin-bottom: 18px;
 }
 .card-badge {
-  display: inline-flex;
-  align-items: center;
+  min-height: 28px;
   padding: 4px 11px;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--surface-2);
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--muted);
   letter-spacing: 0.04em;
@@ -527,8 +536,6 @@
   font-weight: 650;
 }
 .preview-badge {
-  display: inline-flex;
-  align-items: center;
   gap: 7px;
   flex-shrink: 0;
   white-space: nowrap;
@@ -802,8 +809,9 @@
   .product-feature { border-radius: 22px; }
   .feature-layout,
   .feature-macro .feature-layout { padding: 22px; gap: 24px; }
+  .product-identity { gap: 8px; padding-inline-end: 12px; }
   .feature-headline { font-size: 28px; }
-  .product-visual { padding: 20px 16px 16px; border-radius: 16px; }
+  .window-bar { column-gap: 4px; padding-inline: 8px; }
   .visual-trigger .phone-screen { width: 214px; }
   .bento-card { padding: 24px; border-radius: 20px; }
   .filter-bar { border-radius: 18px; width: 100%; padding: 6px; gap: 6px; }
