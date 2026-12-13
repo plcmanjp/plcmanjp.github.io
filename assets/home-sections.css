@@ -837,3 +837,7 @@
   .bento-card:hover, .tool-card:hover, .novel-item:hover, .tool-card:hover .tool-arrow, .visual-trigger:hover > img, .visual-trigger:focus-visible > img { transform: none; }
   .learning-preview.is-y0-on .ladder-wire-flow { animation: none; stroke-dasharray: none; }
 }
+
+/* Digital twin flagship card: wide app screenshot without device frame */
+.dtm-visual .visual-trigger { width: 100%; }
+.dtm-visual .visual-trigger > img { width: 100%; height: auto; }
