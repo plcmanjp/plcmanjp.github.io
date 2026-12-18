@@ -27,7 +27,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <script src="/assets/theme-init.js"></script>
   <link rel="stylesheet" href="/assets/home-base.css?v=87999556bdda">
-  <link rel="stylesheet" href="/assets/home-sections.css?v=23c6ce196f86">
+  <link rel="stylesheet" href="/assets/home-sections.css?v=f25f660343a4">
+  <link rel="stylesheet" href="/assets/home-conveyor.css?v=06bab1b050fa">
 </head>
 <body>
 <a class="skip-link" href="#main-content">본문으로 바로가기</a>
@@ -451,6 +452,16 @@
           </div>
           <span class="preview-hint" id="ladderHint" role="status" aria-live="polite">Y0 자기유지 점등 상태입니다. X1 정지를 눌러 회로를 끊어 보세요.</span>
         </div>
+        <div class="conveyor-preview" aria-label="3D 컨베이어 개념 시연">
+          <div class="conveyor-preview-head">
+            <strong>3D 컨베이어</strong>
+            <span class="conveyor-state" id="conveyorState">Y0 ON / 운전</span>
+          </div>
+          <div class="conveyor-view" id="conveyorView" aria-hidden="true">
+            <p class="conveyor-fallback" id="conveyorFallback">3D 미리보기</p>
+          </div>
+          <p class="conveyor-note">위 기동과 정지 버튼에 연동되는 개념 시연입니다. 실제 설비나 PLC에 연결되지 않습니다.</p>
+        </div>
         <figcaption class="preview-modes">
           <span>기초 24라운드</span>
           <span>미로 10라운드 + 샌드박스 2종</span>
@@ -604,5 +615,6 @@
 <script src="/assets/theme.js"></script>
 <script src="/assets/home-zoom.js"></script>
 <script src="/assets/home-motion.js"></script>
+<script type="module" src="/assets/home-conveyor.js"></script>
 </body>
 </html>
